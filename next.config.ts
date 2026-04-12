@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
-const repoName = "AI-FOMO-网站";
 const isGithubPages = process.env.GITHUB_ACTIONS === "true";
+const repoName = process.env.GITHUB_REPOSITORY?.split("/")[1] ?? "ai-fomo-site";
 
 const nextConfig: NextConfig = {
   output: "export",
